@@ -1,0 +1,30 @@
+[
+  {
+    "file": "1-dashboard.png",
+    "height": 800,
+    "note": "Cover: full November dashboard at t=0 — 4 KPI cards, 3-month chart, 8 category bars, recent transactions, 3 savings goals, insight strip.",
+    "route": "#/",
+    "width": 1280
+  },
+  {
+    "file": "2-transactions.png",
+    "height": 800,
+    "note": "Pre-filled Quick Add, filter chips, search box, full 43-transaction table with running total.",
+    "route": "#/transactions",
+    "width": 1280
+  },
+  {
+    "file": "3-budgets-goals.png",
+    "height": 800,
+    "note": "Budgets view: 8 category cards with live sliders (Groceries at Rp 3.500.000) plus total budget summary bar. Goals are shown on the dashboard and #/goals.",
+    "route": "#/budgets",
+    "width": 1280
+  },
+  {
+    "file": "4-phone.png",
+    "height": 844,
+    "note": "Phone layout: stacked KPIs 2x2, full-width chart, category bars, stacked transaction rows.",
+    "route": "#/",
+    "width": 390
+  }
+]
