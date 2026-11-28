@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>HearthLedger — Household Budget for the Prasetyo Family</title>
+<meta name="description" content="HearthLedger: the Prasetyo household's budget — income, spending by category, transactions, savings goals and three-month reports. Every rupiah has a home.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+      <rect x="2" y="2" width="28" height="28" rx="7" fill="#059669"/>
+      <path d="M9 17l7-6 7 6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11 16.5V22h10v-5.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13 25.5h6" stroke="#A7F3D0" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-text"><strong>HearthLedger</strong>
+      <span class="brand-sub">Prasetyo household · Bandung</span></span>
+  </a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a class="nav-link active" href="#/">Dashboard</a>
+    <a class="nav-link" href="#/transactions">Transactions</a>
+    <a class="nav-link" href="#/budgets">Budgets</a>
+    <a class="nav-link" href="#/goals">Goals</a>
+    <a class="nav-link" href="#/reports">Reports</a>
+  </nav>
+  <div class="month-switch" role="group" aria-label="Month">
+    <button class="month-btn" data-action="switch-month" data-month="2026-09">Sep</button>
+    <button class="month-btn" data-action="switch-month" data-month="2026-10">Oct</button>
+    <button class="month-btn active" data-action="switch-month" data-month="2026-11">Nov 2026</button>
+  </div>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <p><strong>HearthLedger</strong> — every rupiah has a home. Demo data for the Prasetyo household; every figure on this page is live and editable.</p>
+  <nav aria-label="Footer navigation">
+    <a href="#/">Dashboard</a> · <a href="#/transactions">Transactions</a> ·
+    <a href="#/budgets">Budgets</a> · <a href="#/goals">Goals</a> · <a href="#/reports">Reports</a>
+    <span class="footer-month"> · Viewing <span id="current-month-label">November 2026</span></span>
+  </nav>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
